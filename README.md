@@ -1,4 +1,4 @@
-Multithreaded Banking Operation System
+Multithreaded Bank Operation System
 
 Designed and engineered a thread-safe banking system using Java that supports concurrent deposits, withdrawals, and account transfers.
 Applied fine-grained locking using ReentrantLock to prevent race conditions and ensure transcational data consistency under concurrent access.
